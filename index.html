@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tetris</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="shell">
+    <section class="game-area" aria-label="Tetris game">
+      <div class="topbar">
+        <div>
+          <p class="eyebrow">Classic block puzzle</p>
+          <h1>Tetris</h1>
+        </div>
+        <button id="pauseButton" class="icon-button" type="button" aria-label="Pause game" title="일시정지">Pause</button>
+      </div>
+
+      <div class="board-wrap">
+        <canvas id="board" width="300" height="600" aria-label="Tetris board"></canvas>
+        <div id="overlay" class="overlay is-visible">
+          <strong>Tetris</strong>
+          <span>Enter 또는 Start로 시작</span>
+        </div>
+      </div>
+    </section>
+
+    <aside class="side-panel" aria-label="Game information">
+      <div class="panel-block">
+        <span class="label">Next</span>
+        <canvas id="next" width="120" height="120" aria-label="Next tetromino"></canvas>
+      </div>
+
+      <div class="stats">
+        <div>
+          <span class="label">Score</span>
+          <strong id="score">0</strong>
+        </div>
+        <div>
+          <span class="label">Lines</span>
+          <strong id="lines">0</strong>
+        </div>
+        <div>
+          <span class="label">Level</span>
+          <strong id="level">1</strong>
+        </div>
+      </div>
+
+      <div class="controls">
+        <button id="startButton" type="button">Start</button>
+        <button id="restartButton" type="button">Restart</button>
+      </div>
+
+      <div class="help">
+        <h2>Controls</h2>
+        <dl>
+          <div><dt>Move</dt><dd>← →</dd></div>
+          <div><dt>Rotate</dt><dd>↑ or X</dd></div>
+          <div><dt>Soft drop</dt><dd>↓</dd></div>
+          <div><dt>Hard drop</dt><dd>Space</dd></div>
+          <div><dt>Pause</dt><dd>P</dd></div>
+        </dl>
+      </div>
+    </aside>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
